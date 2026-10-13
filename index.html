@@ -48,12 +48,15 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": ["Organization", "ProfessionalService"],
     "@id": "https://www.roamcontent.co/#business",
     "name": "Roam Content Co.",
     "alternateName": "Roam Content",
     "url": "https://www.roamcontent.co/",
+    "logo": "https://www.roamcontent.co/public/logos/favicon.svg",
     "image": "https://www.roamcontent.co/public/media/wedding-ashley-mayson-01.jpg",
+    "email": "hello@tridenteventgroup.ca",
+    "telephone": "+1-431-441-2676",
     "priceRange": "$$",
     "description": "Prairie wedding and event content creator specialising in same-day wedding reels, recap videos, behind-the-scenes, and highlight films for weddings, conferences, sporting and live events across Brandon, Winnipeg, Regina, and all of Manitoba, Saskatchewan and the Canadian Prairies.",
     "keywords": "Prairie wedding content creator, wedding reels, wedding recap video, same-day wedding reel, recap reels, Manitoba, Saskatchewan, Canadian Prairies",
@@ -61,13 +64,25 @@
     "parentOrganization": {
       "@type": "Organization",
       "name": "Trident Event Group",
-      "url": "https://tridenteventgroup.ca/"
+      "legalName": "Trident Event Group Inc.",
+      "url": "https://www.tridenteventgroup.ca"
     },
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "19 Premier Avenue",
       "addressLocality": "Brandon",
       "addressRegion": "MB",
+      "postalCode": "R7B 3N9",
       "addressCountry": "CA"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "email": "hello@tridenteventgroup.ca",
+      "telephone": "+1-431-441-2676",
+      "url": "https://www.roamcontent.co/inquiry.html",
+      "availableLanguage": "English",
+      "areaServed": ["CA-MB", "CA-SK"]
     },
     "geo": {
       "@type": "GeoCoordinates",
@@ -162,7 +177,7 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
   <link rel="icon" href="public/logos/favicon.svg" type="image/svg+xml" />
 </head>
 
@@ -657,21 +672,23 @@
         <p class="footer__parent">A division of <a href="https://tridenteventgroup.ca/" target="_blank" rel="noopener">Trident Event Group</a></p>
       </div>
       <nav class="footer__col" aria-label="Footer navigation">
-        <h4>Explore</h4>
+        <h3>Explore</h3>
         <a href="#feed">The Feed</a>
         <a href="#services">Services</a>
-        <a href="#about">About</a>
+        <a href="/about/">About</a>
         <a href="#journal">Journal</a>
         <a href="inquiry.html">Inquire</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
       </nav>
       <nav class="footer__col" aria-label="Locations">
-        <h4>Locations</h4>
+        <h3>Locations</h3>
         <a href="/brandon/">Brandon, MB</a>
         <a href="/winnipeg/">Winnipeg, MB</a>
         <a href="/regina/">Regina, SK</a>
       </nav>
       <div class="footer__col footer__newsletter">
-        <h4>The Journal</h4>
+        <h3>The Journal</h3>
         <p>Field notes, planning guides, and recent work &mdash; once a season.</p>
         <form class="footer__form" onsubmit="event.preventDefault(); this.classList.add('is-sent');">
           <input type="email" placeholder="your@email.com" aria-label="Email" required />

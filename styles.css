@@ -709,6 +709,19 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
 .page-hero h1 em { font-style: italic; color: var(--ember-soft); }
 .page-hero p { margin: 28px 0 0; max-width: 600px; font-size: clamp(16px, 1.4vw, 19px); line-height: 1.65; color: rgba(245,241,234,0.82); }
 
+/* ── ABOUT / CONTACT / PRIVACY PAGES ─────────────────── */
+.page-body { padding: var(--section-y) 0; }
+.page-body__inner { max-width: 780px; }
+.page-body h2 { font-family: var(--display); font-weight: 400; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.15; letter-spacing: -0.01em; color: var(--ink); margin: 52px 0 16px; }
+.page-body h2:first-child { margin-top: 0; }
+.page-body p, .page-body li { color: var(--ink-soft); font-size: clamp(16px, 1.2vw, 18px); line-height: 1.75; }
+.page-body p { margin: 0 0 18px; }
+.page-body ul:not(.inquire__details) { padding-left: 1.2em; margin: 0 0 18px; }
+.page-body li { margin-bottom: 8px; }
+.page-body strong { color: var(--ink); font-weight: 500; }
+.page-body a { color: var(--ember-deep); border-bottom: 1px solid var(--ember-soft); padding-bottom: 1px; }
+.page-body .inquire__details { margin: 32px 0 8px; }
+
 .inquire { padding: var(--section-y) 0; }
 .inquire__grid { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(40px, 6vw, 100px); align-items: start; }
 .inquire__aside .eyebrow { margin-bottom: 20px; }
@@ -796,7 +809,7 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
 .footer__tagline { line-height: 1.6; max-width: 290px; margin: 0; }
 .footer__parent { margin: 18px 0 0; font-size: 12px; letter-spacing: 0.04em; color: rgba(245,241,234,0.45); }
 .footer__parent a { color: var(--ember); }
-.footer__col h4 { font-family: var(--display); font-size: 20px; font-weight: 400; font-style: italic; color: var(--always-cream); margin: 0 0 22px; }
+.footer__col h3, .footer__col h4 { font-family: var(--display); font-size: 20px; font-weight: 400; font-style: italic; color: var(--always-cream); margin: 0 0 22px; }
 .footer__col a, .footer__col p { display: block; padding: 5px 0; transition: color 0.3s var(--ease); margin: 0; }
 .footer__col a:hover { color: var(--ember); }
 .footer__newsletter p { margin-bottom: 20px; line-height: 1.6; max-width: 290px; }
