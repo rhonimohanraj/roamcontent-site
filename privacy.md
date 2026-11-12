@@ -18,6 +18,12 @@ Plain-language details on what we collect when you inquire or book, how we use i
 
 We use your information to reply to your inquiry, prepare quotes, confirm and plan bookings, deliver your content, send invoices and keep records required by law. We use analytics data in aggregate to improve the site. We do not sell your personal information.
 
+## Advertising and remarketing
+
+We use Google Analytics and advertising tools from Google and Meta (Facebook and Instagram) to measure which pages and ads lead to inquiries, and to show our ads to people who have visited this site. These tools use cookies and similar technologies. Google may connect visits across your devices if you are signed in to a Google account with ad personalization turned on. When you submit an inquiry form, these tools are told that a form was sent; the answers you type stay with us.
+
+You can turn off personalized ads in [Google ad settings](https://adssettings.google.com) and in your [Meta ad preferences](https://accountscenter.facebook.com/ad_preferences), install the [Google Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout), or block cookies in your browser.
+
 ## Who we share it with
 
 We share personal information only with service providers we need to run our business and deliver your event — for example our booking/CRM software, form, email and file-delivery providers, payment processors and the team members or contractors working your event. These providers may store data outside Canada and are only permitted to use it to provide their service to us. We may also disclose information where required by law.
